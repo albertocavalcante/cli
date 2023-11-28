@@ -5,5 +5,8 @@ go_library(
     srcs = ["root.go"],
     importpath = "github.com/albertocavalcante/cli/src/cmd",
     visibility = ["//visibility:public"],
-    deps = ["@com_github_spf13_cobra//:cobra"],
+    deps = [
+        "//src/datadog",
+        "@com_github_spf13_cobra//:cobra",
+    ],
 )

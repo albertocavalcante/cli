@@ -4,6 +4,7 @@ import (
 	"fmt"
 	"os"
 
+	"github.com/albertocavalcante/cli/src/datadog"
 	"github.com/spf13/cobra"
 )
 
@@ -18,6 +19,7 @@ var rootCmd = &cobra.Command{
 			Go, Cobra, Bazel and Bzlmod`,
 	Run: func(cmd *cobra.Command, args []string) {
 		fmt.Println("alb")
+		datadog.ListEvents()
 	},
 }
 
